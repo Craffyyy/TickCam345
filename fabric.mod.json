@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "tickcam",
+  "version": "1.6.0",
+  "name": "TickCam",
+  "authors": [
+    "Craffy"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tickcam.TickCam"
+    ],
+    "modmenu": [
+      "tickcam.ModMenuHook"
+    ]
+  },
+  "mixins": [
+    "tickcam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  },
+  "description": "Records at any tick rate and plays back at normal speed, with sound. By Craffy.",
+  "icon": "assets/tickcam/icon.png"
+}
